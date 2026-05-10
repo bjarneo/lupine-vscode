@@ -1,0 +1,27 @@
+{
+  "name": "lupine-theme",
+  "displayName": "Lupine Omarchy",
+  "description": "A light theme inspired by lupine flowers",
+  "version": "0.0.1",
+  "publisher": "Bjarne",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bjarneo/lupine-vscode"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Lupine",
+        "uiTheme": "vs",
+        "path": "./themes/lupine-color-theme.json"
+      }
+    ]
+  }
+}
